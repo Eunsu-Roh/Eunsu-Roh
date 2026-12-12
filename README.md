@@ -43,6 +43,7 @@
 
 | **Domain** | **Key Topics** |
 | :--- | :--- |
+| **HPC & AI Systems** | • **LLM Systems & Inference Optimization** (GPU Memory Management)<br>• **Parallel & Distributed Computing** (Scalable HPC Architectures)<br>• **Memory & Storage Systems** (High-Performance I/O) |
 | **Quantum AI** | • **VQC** (Variational Quantum Circuits)<br>• **QNN** (Quantum Neural Networks)<br>• **Hybrid Classical-Quantum Architectures** |
 | **Computer Vision** | • **Anomaly Detection**<br>• **Object Detection & Segmentation** (YOLO, SAM) |
 | **Generative AI & Autonomous AI Agents** | • **LLM Pipelines**<br>• **Agentic Frameworks** (Google ADK)<br>• **Conversational & Multimodal AI** |
@@ -57,14 +58,17 @@
 ### Data Science & Math
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=pandas&logoColor=black"/>
 
+### Systems & HPC (Ongoing)
+<img src="https://img.shields.io/badge/C%2B%2B-4A5568?style=for-the-badge&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/Linux-4A5568?style=for-the-badge&logo=linux&logoColor=white"/> <img src="https://img.shields.io/badge/CUDA-4A5568?style=for-the-badge&logo=nvidia&logoColor=white"/> <img src="https://img.shields.io/badge/Operating%20Systems-4A5568?style=for-the-badge"/> <img src="https://img.shields.io/badge/Computer%20Architecture-4A5568?style=for-the-badge"/> <img src="https://img.shields.io/badge/Parallel%20Computing-4A5568?style=for-the-badge"/>
+
 <br>
 
 ## 📐 Mathematical & Academic Proficiency
 
 My research is grounded in a strong mathematical foundation and academic dedication:
-* **Academic Excellence:** Ranked **1st / 113 students** in the Software Engineering department (4-1 Semester).
-* **Mathematics for AI:** Top performer, ranking **1st / 73** (Final Exam) and **2nd / 73** (Midterm Exam).
-* **Core Foundation:** Highly proficient and deeply interested in **Linear Algebra**, Matrix Calculus, Multivariable Calculus, and Probability & Statistics.
+- **Academic Excellence:** Ranked **1st / 113 students** in the Software Engineering department (4-1 Semester).
+- **Mathematics for AI:** Top performer, ranking **1st / 73** (Final Exam) and **2nd / 73** (Midterm Exam).
+- **Core Foundation:** Highly proficient and deeply interested in **Linear Algebra**, Matrix Calculus, Multivariable Calculus, and Probability & Statistics.
 
 <br>
 
