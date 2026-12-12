@@ -58,7 +58,7 @@
 ### Data Science & Math
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=pandas&logoColor=black"/>
 
-### Systems & HPC (Ongoing)
+### (Ongoing) Systems & HPC 
 <img src="https://img.shields.io/badge/C%2B%2B-4A5568?style=for-the-badge&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/Linux-4A5568?style=for-the-badge&logo=linux&logoColor=white"/> <img src="https://img.shields.io/badge/CUDA-4A5568?style=for-the-badge&logo=nvidia&logoColor=white"/> <img src="https://img.shields.io/badge/Operating%20Systems-4A5568?style=for-the-badge"/> <img src="https://img.shields.io/badge/Computer%20Architecture-4A5568?style=for-the-badge"/> <img src="https://img.shields.io/badge/Parallel%20Computing-4A5568?style=for-the-badge"/>
 
 <br>
