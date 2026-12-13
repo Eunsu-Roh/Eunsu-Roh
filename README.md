@@ -13,10 +13,10 @@
 <br>
 
 <p align="center">
-  Majoring in <strong>Software Engineering</strong>, I am actively building my foundation in <strong>Systems for AI</strong>, <strong>Distributed Systems</strong>, and <strong>Machine Learning</strong>.<br>
-  I am passionate about bridging AI models with scalable computing to solve real-world hardware and performance bottlenecks.<br>
-  In the long term, I am also interested in building hybrid systems that integrate quantum computing with HPC.<br><br>
-  <sub><em>Undergraduate Researcher @ Quantum AI Lab, Korea Aerospace University (Apr 2025 – Jul 2026)</em></sub>
+  Majoring in <strong>Software Engineering</strong>, I am building my foundation in <strong>Systems for AI</strong>, <strong>Distributed Systems</strong>, and <strong>Machine Learning</strong>.<br>
+  I am interested in making AI models and data-intensive applications faster, scalable, and more reliable at the system level.<br>
+  Building on my undergraduate research in deep learning and hybrid quantum-classical models, I am now focusing on scalable AI and system infrastructure.<br><br>
+  <sub><em>Senior in Software Engineering @ Korea Aerospace University · Undergraduate Researcher @ Quantum AI Lab (Apr 2025 – Jul 2026)</em></sub>
 </p>
 
 <br>
