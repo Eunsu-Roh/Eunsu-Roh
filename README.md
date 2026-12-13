@@ -52,14 +52,14 @@
 
 ## 💻 Tech Stack
 
-### Languages & Frameworks
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/> <img src="https://img.shields.io/badge/PennyLane-000000?style=for-the-badge&logo=python&logoColor=F59E0B"/>
+### Languages & AI Frameworks
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/> <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/> <img src="https://img.shields.io/badge/Google%20ADK-4285F4?style=for-the-badge&logo=google&logoColor=white"/> <img src="https://img.shields.io/badge/PennyLane-000000?style=for-the-badge&logo=python&logoColor=F59E0B"/>
 
 ### Data Science & Math
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=pandas&logoColor=black"/>
 
-### (Ongoing) Systems & HPC 
-<img src="https://img.shields.io/badge/C%2B%2B-4A5568?style=for-the-badge&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/Linux-4A5568?style=for-the-badge&logo=linux&logoColor=white"/> <img src="https://img.shields.io/badge/CUDA-4A5568?style=for-the-badge&logo=nvidia&logoColor=white"/> <img src="https://img.shields.io/badge/Operating%20Systems-4A5568?style=for-the-badge"/> <img src="https://img.shields.io/badge/Computer%20Architecture-4A5568?style=for-the-badge"/> <img src="https://img.shields.io/badge/Parallel%20Computing-4A5568?style=for-the-badge"/>
+### (Ongoing) Systems & Cloud Infrastructure
+<img src="https://img.shields.io/badge/C%2B%2B-4A5568?style=for-the-badge&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/Linux-4A5568?style=for-the-badge&logo=linux&logoColor=white"/> <img src="https://img.shields.io/badge/Operating%20Systems-4A5568?style=for-the-badge"/> <img src="https://img.shields.io/badge/Distributed%20Systems-4A5568?style=for-the-badge"/> <img src="https://img.shields.io/badge/Cloud%20Systems-4A5568?style=for-the-badge"/> <img src="https://img.shields.io/badge/LLM%20Infrastructure-4A5568?style=for-the-badge"/>
 
 <br>
 
