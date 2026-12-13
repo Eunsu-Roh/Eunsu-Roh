@@ -43,7 +43,7 @@
 
 | **Domain** | **Key Topics** |
 | :--- | :--- |
-| **Systems for AI & Distributed Infrastructure** | • **LLM & Agent Infrastructure** (Inference & Context Optimization)<br>• **Cloud & Distributed Systems** (Reliability, SRE, & Scalable Computing)<br>• **Storage & Data Systems** (High-Performance I/O & Data-Intensive Workloads) |
+| **Systems for AI & Distributed Infrastructure** | • **LLM & Agent Infrastructure** (Inference & Context Optimization)<br>• **Cloud & Distributed Systems** (Reliability, SRE, & Scalable Computing)<br>|
 | **Autonomous AI Agents** | • **Multi-Agent Orchestration & State Management** (Google ADK)<br>• **AI Agents for Software Engineering & Cloud Operations**<br>• **Tool-Use & Interactive Agent Environments** |
 | **Machine Learning & Quantum AI** *(Prior Research)* | • **Deep Learning & Anomaly Detection** (PyTorch)<br>• **Hybrid Classical-Quantum Models** (VQC, QNN, PennyLane) |
 
