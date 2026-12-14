@@ -43,8 +43,8 @@
 
 | **Domain** | **Key Topics** |
 | :--- | :--- |
-| **Systems for AI & Distributed Infrastructure** | • **LLM & Agent Infrastructure** (Inference & Context Optimization)<br>• **Cloud & Distributed Systems** (Reliability, SRE, & Scalable Computing)<br>|
-| **Autonomous AI Agents** | • **Multi-Agent Orchestration & State Management** (Google ADK)<br>• **AI Agents for Software Engineering & Cloud Operations**<br>• **Tool-Use & Interactive Agent Environments** |
+| **Systems for ML** | • **Efficient ML Training & Inference** (Model & Workload Optimization)<br>• **AI System Infrastructure** (Memory, Data Handling, & Serving) |
+| **Computer Systems** | • **Operating Systems & Concurrency** (Resource & Memory Management)<br>• **Database & Storage Systems** (Data Processing, Caching, & Indexing) |
 | **Machine Learning & Quantum AI** *(Prior Research)* | • **Deep Learning & Anomaly Detection** (PyTorch)<br>• **Hybrid Classical-Quantum Models** (VQC, QNN, PennyLane) |
 
 <br>
@@ -57,8 +57,8 @@
 ### Data Science & Math
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=pandas&logoColor=black"/>
 
-### (Ongoing) Systems & Cloud Infrastructure
-<img src="https://img.shields.io/badge/C%2B%2B-4A5568?style=for-the-badge&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/Linux-4A5568?style=for-the-badge&logo=linux&logoColor=white"/> <img src="https://img.shields.io/badge/Operating%20Systems-4A5568?style=for-the-badge"/> <img src="https://img.shields.io/badge/Distributed%20Systems-4A5568?style=for-the-badge"/> <img src="https://img.shields.io/badge/Cloud%20Systems-4A5568?style=for-the-badge"/> <img src="https://img.shields.io/badge/LLM%20Infrastructure-4A5568?style=for-the-badge"/>
+### (Ongoing) Systems & AI Infrastructure
+<img src="https://img.shields.io/badge/C%2B%2B-4A5568?style=for-the-badge&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/Linux-4A5568?style=for-the-badge&logo=linux&logoColor=white"/> <img src="https://img.shields.io/badge/Operating%20Systems-4A5568?style=for-the-badge"/> <img src="https://img.shields.io/badge/Distributed%20Systems-4A5568?style=for-the-badge"/> <img src="https://img.shields.io/badge/AI%20Infrastructure-4A5568?style=for-the-badge"/>
 
 <br>
 
