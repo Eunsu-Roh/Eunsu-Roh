@@ -13,7 +13,7 @@
 <br>
 
 <p align="center">
-  Majoring in <strong>Software Engineering</strong>, I am building my foundation in <strong>Systems for ML</strong>, <strong>Computer Systems</strong>, and <strong>Machine Learning</strong>.<br>
+  Majoring in <strong>Software Engineering</strong>, I am building my foundation in <strong>Systems for ML</strong>, <strong>Computer Systems</strong>, <strong>Machine Learning</strong>, and <strong>Quantum Computing</strong>.<br>
   I am interested in running and scaling machine learning workloads efficiently at the system level.<br>
   With a background in deep learning and hybrid quantum-classical models, I am now focusing on efficient AI infrastructure.<br><br>
   <sub><em>Senior in Software Engineering @ Korea Aerospace University · Undergraduate Researcher @ Quantum AI Lab (Apr 2025 – Jul 2026)</em></sub>
