@@ -45,7 +45,7 @@
 | :--- | :--- |
 | **Systems for ML** | • **Efficient ML Training & Inference** (Model & Workload Optimization)<br>• **AI System Infrastructure** (Memory, Data Handling, & Serving) |
 | **Computer Systems** | • **Operating Systems & Concurrency** (Resource & Memory Management)<br>• **Database & Storage Systems** (Data Processing, Caching, & Indexing) |
-| **Machine Learning & Quantum AI** *(Prior Research)* | • **Deep Learning & Anomaly Detection** (PyTorch)<br>• **Hybrid Classical-Quantum Models** (VQC, QNN, PennyLane) |
+| **Machine Learning & Quantum AI** | • **Deep Learning & Anomaly Detection** (PyTorch)<br>• **Hybrid Classical-Quantum Models** (VQC, QNN, PennyLane) |
 
 <br>
 
